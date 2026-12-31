@@ -1,7 +1,9 @@
 """챕터 02 - if elif else
 """
 입력 = input("점수 :")
-if 입력.isdigit == True:
+if not 입력.isdigit():
+    print("숫자만 입력 해주세요") 
+else:
     점수 = int(입력)
     if 점수 >= 90: # 만약 점수가 90점 이상이면 등급을 A로 설정
         등급 = "A"    
@@ -15,6 +17,4 @@ if 입력.isdigit == True:
 
     if 점수 >= 90:
         print("우수상")
-    print("판정 끝")
-else:
-    print("숫자만 입력 해주세요")        
+    print("판정 끝")    
